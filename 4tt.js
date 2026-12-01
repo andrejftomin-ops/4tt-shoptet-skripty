@@ -92,7 +92,7 @@
   }
   function isCleaner(n) {
     if (/^\s*čistič/i.test(n)) return true;                                        // SK + CZ
-    return /tisztító/i.test(n) && !/szivacs|kefe/i.test(n);                        // HU
+    return /tisztító/i.test(n) && !/tisztító\s+szivacs|kefe/i.test(n);             // HU (nie samotné hubky a kefky)
   }
   var cleanerSeason = CLEANER_MONTHS.indexOf(new Date().getMonth() + 1) !== -1;
 
