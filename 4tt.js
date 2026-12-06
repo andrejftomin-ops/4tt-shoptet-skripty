@@ -30,7 +30,10 @@
       cleanT: 'Odporúčanie pre čističe',
       clean: 'Čističom nerobí dobre mráz. V chladnom období neodporúčame doručenie do vonkajších výdajných boxov – lepšia voľba je kuriér na adresu alebo výdajné miesto v prevádzke.',
       xmasT: 'Doručenie pred sviatkami',
-      xmas: 'Pred Vianocami majú prepravcovia výrazne viac zásielok, preto sa doručenie môže predĺžiť o niekoľko dní. Uvedený čas doručenia je orientačný. Ak potrebuješ tovar načas pod stromček, odporúčame objednať čo najskôr.',
+      xmas: 'Pred Vianocami majú prepravcovia výrazne viac zásielok, preto sa doručenie môže predĺžiť. Ak potrebuješ tovar načas pod stromček, objednaj čo najskôr.',
+      xmasTimesT: 'Orientačná doba doručenia',
+      xmasTimes: [['Packeta', '2–6 pracovných dní'], ['GLS', '1–3 pracovné dni']],
+      xmasTimesN: 'Podľa vyťaženia prepravcov sa môže predĺžiť.',
       ok: 'Rozumiem', close: 'Zavrieť'
     },
     cs: {
@@ -41,7 +44,10 @@
       cleanT: 'Doporučení pro čističe',
       clean: 'Čističům mráz nesvědčí. V chladném období nedoporučujeme doručení do venkovních výdejních boxů – lepší volbou je kurýr na adresu nebo výdejní místo v provozovně.',
       xmasT: 'Doručení před svátky',
-      xmas: 'Před Vánoci mají dopravci výrazně více zásilek, proto se doručení může prodloužit o několik dní. Uvedená doba doručení je orientační. Pokud potřebujete zboží včas pod stromeček, doporučujeme objednat co nejdříve.',
+      xmas: 'Před Vánoci mají dopravci výrazně více zásilek, proto se doručení může prodloužit. Pokud potřebujete zboží včas pod stromeček, objednejte co nejdříve.',
+      xmasTimesT: 'Orientační doba doručení',
+      xmasTimes: [['Packeta', '2–6 pracovních dnů'], ['GLS', '2–4 pracovní dny']],
+      xmasTimesN: 'Podle vytížení dopravců se může prodloužit.',
       ok: 'Rozumím', close: 'Zavřít'
     },
     hu: {
@@ -52,7 +58,10 @@
       cleanT: 'Javaslat a tisztítókhoz',
       clean: 'A tisztítóknak nem tesz jót a fagy. A hideg időszakban nem javasoljuk a kültéri csomagautomatába történő szállítást – jobb választás a futárszolgálat vagy a beltéri átvevőhely.',
       xmasT: 'Szállítás az ünnepek előtt',
-      xmas: 'Karácsony előtt a futárszolgálatok jóval több csomagot szállítanak, ezért a kézbesítés néhány nappal tovább tarthat. A feltüntetett szállítási idő tájékoztató jellegű. Ha a terméket időben a fa alá szeretné, javasoljuk, hogy minél előbb rendeljen.',
+      xmas: 'Karácsony előtt a futárszolgálatok jóval több csomagot szállítanak, ezért a kézbesítés tovább tarthat. Ha a terméket időben a fa alá szeretné, rendeljen minél előbb.',
+      xmasTimesT: 'Tájékoztató szállítási idő',
+      xmasTimes: [['Packeta', '3–10 munkanap'], ['GLS', '1–4 munkanap']],
+      xmasTimesN: 'A futárszolgálatok leterheltségétől függően hosszabb is lehet.',
       ok: 'Értem', close: 'Bezárás'
     }
   }[lang];
@@ -71,7 +80,11 @@
     '#xmas-box{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;max-width:470px;width:100%;border-radius:16px;padding:26px 30px 24px 36px;color:#1d2b3a;font-size:15px;line-height:1.55;background:linear-gradient(135deg,#fff 0%,#fff 55%,#fdf3f3 100%);box-shadow:0 18px 50px rgba(0,0,0,.4);overflow:hidden;animation:xu .3s ease}' +
     '#xmas-box:before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:repeating-linear-gradient(45deg,#c8102e 0 10px,#fff 10px 20px)}' +
     '#xmas-box .xt svg{width:120px;height:auto;display:block}' +
-    '#xmas-box h3{margin:0 0 8px;font-size:22px;line-height:1.25;color:#c8102e;font-weight:800}#xmas-box p{margin:0 0 16px}' +
+    '#xmas-box h3{margin:0 0 8px;font-size:22px;line-height:1.25;color:#c8102e;font-weight:800}#xmas-box p{margin:0 0 12px}' +
+    '#xmas-box .xd{width:100%;margin:0 0 16px;border:1px solid #e8dede;border-radius:10px;background:#fff;overflow:hidden;font-size:14px}' +
+    '#xmas-box .xd-h{background:#f6efef;color:#7a2a2a;font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase;padding:6px 12px}' +
+    '#xmas-box .xd-r{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 14px;border-top:1px solid #f1e8e8}#xmas-box .xd-r b{color:#1d2b3a}#xmas-box .xd-r span{color:#1f7a3a;font-weight:700}' +
+    '#xmas-box .xd-n{padding:6px 12px 8px;font-size:12.5px;color:#6b7785;background:#fcfafa;border-top:1px solid #f1e8e8}' +
     '#xmas-box .xok{background:#1f7a3a;color:#fff;border:0;border-radius:8px;padding:11px 34px;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 3px 0 #145528}#xmas-box .xok:hover{background:#238a42}' +
     '#xmas-box .xx{position:absolute;top:8px;right:12px;background:none;border:0;color:#999;font-size:24px;padding:0;line-height:1;cursor:pointer}#xmas-box .xx:hover{color:#333}' +
     '@media(max-width:480px){#xmas-box{padding:22px 18px 20px 26px}#xmas-box .xt svg{width:95px}#xmas-box h3{font-size:20px}}';
@@ -161,12 +174,15 @@
 
   function xmasPopup() {
     if (!inXmas() || !document.getElementById('order-shipping-methods') || document.getElementById('xmas-ov')) return;
+    var times = '<div class="xd"><div class="xd-h">' + TEXT.xmasTimesT + '</div>' +
+      TEXT.xmasTimes.map(function (t) { return '<div class="xd-r"><b>' + t[0] + '</b><span>' + t[1] + '</span></div>'; }).join('') +
+      '<div class="xd-n">' + TEXT.xmasTimesN + '</div></div>';
     var ov = document.createElement('div');
     ov.id = 'xmas-ov';
     ov.innerHTML = '<div id="xmas-box" role="dialog" aria-modal="true">' +
       '<button type="button" class="xx" aria-label="' + TEXT.close + '">×</button>' +
       '<div class="xt">' + racketTree() + '</div>' +
-      '<div class="xc"><h3>' + TEXT.xmasT + '</h3><p>' + TEXT.xmas + '</p>' +
+      '<div class="xc"><h3>' + TEXT.xmasT + '</h3><p>' + TEXT.xmas + '</p>' + times +
       '<button type="button" class="xok">' + TEXT.ok + '</button></div></div>';
     [].forEach.call(ov.querySelectorAll('button'), function (b) { b.onclick = function () { ov.remove(); }; });
     ov.onclick = function (e) { if (e.target === ov) ov.remove(); };
