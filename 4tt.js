@@ -3,7 +3,7 @@
  * stolnytenis.sk (SK) · pingpongobchod.cz (CZ) · pingpongbolt.hu (HU)
  *
  * Vloženie do Shoptetu (Vzhľad a obsah → Editor → HTML kód → Pätička):
- *   <script src="https://cdn.jsdelivr.net/gh/andrejftomin-ops/4tt-shoptet-skripty@main/4tt.js" defer></script>
+ *   načítava sa cez krátky loader s denným parametrom ?v=RRRR-MM-DD (pozri README.md)
  *
  * Moduly:
  *   1. Upozornenie chlad – lepidlá (celý rok) a čističe (november – marec)

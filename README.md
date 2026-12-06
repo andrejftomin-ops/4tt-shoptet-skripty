@@ -7,8 +7,11 @@ Jazyk (SK/CZ/HU) sa vyberá automaticky podľa domény.
 *Vzhľad a obsah → Editor → HTML kód → Pätička (pred uzatváracím tagom BODY):*
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/andrejftomin-ops/4tt-shoptet-skripty@main/4tt.js" defer></script>
+<!-- 4TT skripty (GitHub: andrejftomin-ops/4tt-shoptet-skripty) -->
+<script>(function(){var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/gh/andrejftomin-ops/4tt-shoptet-skripty@main/4tt.js?v='+new Date().toISOString().slice(0,10);s.defer=true;document.head.appendChild(s);})();</script>
 ```
+
+Parameter `?v=` sa mení každý deň, takže prehliadače zákazníkov si súbor stiahnu nanovo najneskôr na druhý deň (bez neho by si ho mohli držať až 7 dní).
 
 ## Moduly v `4tt.js`
 | Modul | Kde | Kedy |
